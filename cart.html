@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Shopping Cart - The Sweet Corner</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style> body { font-family: 'Poppins', sans-serif; } </style>
+</head>
+<body class="bg-pink-50 text-gray-800">
+
+    <header class="bg-white shadow-md sticky top-0 z-10">
+         <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-pink-500">The Sweet Corner</a>
+            <div class="hidden md:flex space-x-6 items-center">
+                <a href="index.html" class="hover:text-pink-500">Home</a>
+                <a href="index.html#featured" class="hover:text-pink-500">All Desserts</a>
+            </div>
+            <a href="cart.html" class="relative">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-gray-600 hover:text-pink-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" /></svg>
+                <span id="cart-count" class="absolute -top-2 -right-2 bg-pink-500 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">0</span>
+            </a>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+        <h1 class="text-3xl font-bold text-center mb-8">Your Shopping Cart</h1>
+        
+        <div class="bg-white p-8 rounded-lg shadow-lg">
+            <div id="cart-items-container" class="divide-y divide-gray-200">
+                </div>
+            
+            <div class="mt-8 pt-6 border-t border-gray-200 text-right">
+                <p class="text-xl font-bold">Total: <span id="cart-total">₹0.00</span></p>
+                <button class="mt-4 bg-pink-500 text-white font-semibold py-3 px-8 rounded-full hover:bg-pink-600">
+                    Proceed to Checkout
+                </button>
+            </div>
+        </div>
+    </main>
+    <script src="cart.js" defer></script>
+</body>
+</html>

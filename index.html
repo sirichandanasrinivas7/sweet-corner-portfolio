@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Sweet Corner - Artisan Desserts</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Applying the Poppins font to our site */
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-pink-50 text-gray-800">
+
+    <header class="bg-white shadow-md sticky top-0 z-10">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-pink-500">The Sweet Corner</a>
+            <div class="hidden md:flex space-x-6 items-center">
+                <a href="#" class="hover:text-pink-500">Home</a>
+                <a href="#" class="hover:text-pink-500">All Desserts</a>
+                <a href="#" class="hover:text-pink-500">About</a>
+                <a href="#" class="hover:text-pink-500">Contact</a>
+            </div>
+            <a href="cart.html" class="relative">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-gray-600 hover:text-pink-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+    </svg>
+    <span id="cart-count" class="absolute -top-2 -right-2 bg-pink-500 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">0</span>
+</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="bg-white py-20">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-4xl md:text-6xl font-bold text-gray-800">Indulge in Heavenly Desserts</h1>
+                <p class="mt-4 text-lg text-gray-600">Handcrafted with love, just for you.</p>
+                <a href="#featured" class="mt-8 inline-block bg-pink-500 text-white font-semibold py-3 px-8 rounded-full hover:bg-pink-600 transition duration-300">Explore Our Treats</a>
+            </div>
+        </section>
+
+        <section id="featured" class="py-16">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center mb-12">Our Featured Desserts</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                    
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition duration-300">
+                        <img src="images/redvelvetcupcakes.jpg" alt="Velvet Red Cupcake" class="w-full h-64 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">Velvet Red Cupcake</h3>
+                            <p class="text-gray-600 mb-4">A soft, moist cupcake with a rich cream cheese frosting.</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-pink-500">₹150</span>
+                                <button 
+                                class="add-to-cart-btn bg-gray-800 text-white py-2 px-4 rounded-full hover:bg-gray-700"
+                                data-product-id="1"
+                                data-name="Velvet Red Cupcake"
+                                data-price="150">
+                                Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition duration-300">
+                        <img src="images/rainbowmacarons.webp" alt="Rainbow Macarons" class="w-full h-64 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">Rainbow Macarons</h3>
+                            <p class="text-gray-600 mb-4">A delightful assortment of almond meringue cookies.</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-pink-500">₹350</span>
+                                <button 
+                                class="add-to-cart-btn bg-gray-800 text-white py-2 px-4 rounded-full hover:bg-gray-700"
+                                data-product-id="2"
+                                data-name="Rainbow Macarons"
+                                data-price="350">
+                                Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition duration-300">
+                        <img src="images/chocolate-lava-cake.jpg" alt="Choco Lava Cake" class="w-full h-64 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">Choco Lava Cake</h3>
+                            <p class="text-gray-600 mb-4">Warm, decadent chocolate cake with a gooey molten center.</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-pink-500">₹250</span>
+                                <button 
+                                class="add-to-cart-btn bg-gray-800 text-white py-2 px-4 rounded-full hover:bg-gray-700"
+                                data-product-id="1"
+                                data-name="Choco Lava Cake"
+                                data-price="250">
+                                Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-white mt-16 py-8">
+        <div class="container mx-auto px-6 text-center text-gray-600">
+            <p>&copy; 2025 The Sweet Corner. All Rights Reserved.</p>
+            <p class="text-sm mt-2">Designed to showcase frontend skills.</p>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
